@@ -1,0 +1,51 @@
+# ===== 环境 & 密钥 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.*
+
+# ===== 依赖 =====
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pnpm-store/
+
+# ===== 构建产物 =====
+dist/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ===== 日志 & 临时文件 =====
+*.log
+*.tmp
+*.temp
+*.cache
+.DS_Store
+Thumbs.db
+
+# ===== IDE & 编辑器 =====
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 系统文件 =====
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== 覆盖 & 配置 =====
+*.local
+*.local.*
